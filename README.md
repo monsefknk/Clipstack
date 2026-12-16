@@ -1,5 +1,6 @@
 # Clipstack 📋 — clipboard history that respects your passwords
 
+[![CI](https://github.com/monsefknk/Clipstack/actions/workflows/ci.yml/badge.svg)](https://github.com/monsefknk/Clipstack/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![macOS 14](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
 ![MenuBarExtra](https://img.shields.io/badge/SwiftUI-MenuBarExtra-0A84FF)
