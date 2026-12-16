@@ -1,0 +1,39 @@
+name: Clipstack
+options:
+  bundleIdPrefix: dev.portfolio
+  deploymentTarget:
+    macOS: "14.0"
+packages:
+  ClipKit:
+    path: ClipKit
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Clipstack:
+    type: application
+    platform: macOS
+    sources: [Clipstack]
+    dependencies:
+      - package: ClipKit
+    info:
+      path: Clipstack/Info.plist
+      properties:
+        LSUIElement: true
+        CFBundleDisplayName: Clipstack
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.portfolio.clipstack
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+schemes:
+  Clipstack:
+    build:
+      targets:
+        Clipstack: all
+    test:
+      targets:
+        - package: ClipKit/ClipKitTests

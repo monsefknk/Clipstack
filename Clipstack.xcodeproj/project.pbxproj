@@ -1,0 +1,348 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		481639A94C8364F38D1060C2 /* ClipKit in Frameworks */ = {isa = PBXBuildFile; productRef = 643BFF4D6C52BF1DA447CEBA /* ClipKit */; };
+		518843348FED24F0D0E5EE0D /* ClipstackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03343C6656F70C95A0DE397C /* ClipstackApp.swift */; };
+		7446CC9EE9591742021DA456 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 574877B1FC496ABB8D054A18 /* Assets.xcassets */; };
+		8C3AC3FB394176F78C819CED /* ClipsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7033D0B73FBD92D45F411F94 /* ClipsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03343C6656F70C95A0DE397C /* ClipstackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipstackApp.swift; sourceTree = "<group>"; };
+		200DEC1D13752EA64E358EA7 /* ClipKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ClipKit; path = ClipKit; sourceTree = SOURCE_ROOT; };
+		33B404AD88209444D8E14B8B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		574877B1FC496ABB8D054A18 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		66EBD5E70DC97A3385DA514A /* Clipstack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Clipstack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7033D0B73FBD92D45F411F94 /* ClipsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		998BC0F06CE681874248277E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				481639A94C8364F38D1060C2 /* ClipKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4515955326700B8EFE49CFB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				66EBD5E70DC97A3385DA514A /* Clipstack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5767ED12F040ACFB63637A5C /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				200DEC1D13752EA64E358EA7 /* ClipKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6C09EE6BA171427A4CBCC94D /* Clipstack */ = {
+			isa = PBXGroup;
+			children = (
+				574877B1FC496ABB8D054A18 /* Assets.xcassets */,
+				03343C6656F70C95A0DE397C /* ClipstackApp.swift */,
+				7033D0B73FBD92D45F411F94 /* ClipsView.swift */,
+				33B404AD88209444D8E14B8B /* Info.plist */,
+			);
+			path = Clipstack;
+			sourceTree = "<group>";
+		};
+		A3F0BBEA6EAD7F9D5E326D46 = {
+			isa = PBXGroup;
+			children = (
+				6C09EE6BA171427A4CBCC94D /* Clipstack */,
+				5767ED12F040ACFB63637A5C /* Packages */,
+				4515955326700B8EFE49CFB6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3846587F6F2C79D5BAF32DBB /* Clipstack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D3B3CCDFC39D2247489946E /* Build configuration list for PBXNativeTarget "Clipstack" */;
+			buildPhases = (
+				F2B694692D6CF28E673ACE25 /* Sources */,
+				519B2A7863387F62D87ABBFA /* Resources */,
+				998BC0F06CE681874248277E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Clipstack;
+			packageProductDependencies = (
+				643BFF4D6C52BF1DA447CEBA /* ClipKit */,
+			);
+			productName = Clipstack;
+			productReference = 66EBD5E70DC97A3385DA514A /* Clipstack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		398885288B310507C1ECAEB9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 457492788020658704DDA410 /* Build configuration list for PBXProject "Clipstack" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A3F0BBEA6EAD7F9D5E326D46;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D1174BE6E89FC3786EFB6CD5 /* XCLocalSwiftPackageReference "ClipKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4515955326700B8EFE49CFB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3846587F6F2C79D5BAF32DBB /* Clipstack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		519B2A7863387F62D87ABBFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7446CC9EE9591742021DA456 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2B694692D6CF28E673ACE25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C3AC3FB394176F78C819CED /* ClipsView.swift in Sources */,
+				518843348FED24F0D0E5EE0D /* ClipstackApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		02F830FACFB87B989D38EFE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		3D166325695D6574C6591BFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Clipstack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.portfolio.clipstack;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7CDD4A8FB83D7CBE48123D23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Clipstack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.portfolio.clipstack;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		FAB1FBF12615F3AB58E19EC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D3B3CCDFC39D2247489946E /* Build configuration list for PBXNativeTarget "Clipstack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D166325695D6574C6591BFF /* Debug */,
+				7CDD4A8FB83D7CBE48123D23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		457492788020658704DDA410 /* Build configuration list for PBXProject "Clipstack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02F830FACFB87B989D38EFE1 /* Debug */,
+				FAB1FBF12615F3AB58E19EC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D1174BE6E89FC3786EFB6CD5 /* XCLocalSwiftPackageReference "ClipKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ClipKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		643BFF4D6C52BF1DA447CEBA /* ClipKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClipKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 398885288B310507C1ECAEB9 /* Project object */;
+}
